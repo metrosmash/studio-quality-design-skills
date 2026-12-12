@@ -1,6 +1,6 @@
 {
   "name": "@metrosmash/studio-quality-design-skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Reusable AI agent skills for carousel and website creation",
   "keywords": [
     "ai",
@@ -25,7 +25,7 @@
   "author": "",
   "type": "commonjs",
   "bin": {
-    "studio-quality-skills": "./bin/install.js"
+    "studio-quality-skills": "bin/install.js"
   },
   "files": [
     "bin",

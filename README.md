@@ -2,6 +2,39 @@
 
 Reusable AI agent skills for carousel and website creation. Each skill is a single Markdown file: paste it into any AI tool — Claude, ChatGPT, Gemini, Copilot, Cursor, Claude Code — and it designs with studio-quality rules baked in.
 
+## Install
+
+[![npm version](https://img.shields.io/npm/v/@metrosmash/studio-quality-design-skills.svg)](https://www.npmjs.com/package/@metrosmash/studio-quality-design-skills)
+
+```sh
+npm i @metrosmash/studio-quality-design-skills
+```
+
+This downloads the `skills/` folder into `node_modules/@metrosmash/studio-quality-design-skills/skills/`. Reference the skill file from there (e.g. `node_modules/@metrosmash/studio-quality-design-skills/skills/unvibe-build/SKILL.md`), or copy it into your repo as shown below.
+
+### Global install (available in every project)
+
+Install once with `-g`, and the skills are copied into `~/.agent/skills/` so any agent session can use them — no per-project setup:
+
+```sh
+npm i -g @metrosmash/studio-quality-design-skills
+```
+
+This runs automatically on global install. If it was skipped (e.g. `--ignore-scripts`), run it by hand:
+
+```sh
+studio-quality-skills install          # global: ~/.agent/skills/
+studio-quality-skills install --project # current project: ./.agent/skills/
+studio-quality-skills list              # show what's installed
+studio-quality-skills uninstall         # remove them again
+```
+
+Prefer not to install globally? `npx` works too — it fetches the package and runs the installer without keeping it:
+
+```sh
+npx @metrosmash/studio-quality-design-skills install
+```
+
 ## Skills
 
 | Skill | What it does |
@@ -46,7 +79,7 @@ Original work:
 [AI Design Kit](https://publikphigor.com/gift)
 
 Skill adaptation and implementation:
-Ajiboye Toluwalase
+[Ajiboye Toluwalase](https://www.github.com/metrosmash)
 
 This project adapts the original prompt collection
 into an agent-compatible skill format (`SKILL.md` files,

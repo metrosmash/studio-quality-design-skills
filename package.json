@@ -1,6 +1,6 @@
 {
   "name": "@metrosmash/studio-quality-design-skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Reusable AI agent skills for carousel and website creation",
   "keywords": [
     "ai",
@@ -24,13 +24,17 @@
   "license": "MIT",
   "author": "",
   "type": "commonjs",
-  "main": "index.js",
+  "bin": {
+    "studio-quality-skills": "./bin/install.js"
+  },
   "files": [
+    "bin",
     "skills",
     "README.md",
     "LICENSE"
   ],
   "scripts": {
+    "postinstall": "node ./bin/install.js --postinstall",
     "test": "echo \"Error: no test specified\" && exit 1"
   }
 }

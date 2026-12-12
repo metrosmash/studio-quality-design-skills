@@ -1,0 +1,12 @@
+
+{
+  "name": "@ajiboyetoluwalase/studio-quality-design-skills",
+  "version": "1.0.0",
+  "description": "Reusable AI agent skills for Carousel and website creation",
+  "license": "MIT",
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE"
+  ]
+}

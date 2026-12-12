@@ -24,8 +24,8 @@ function parseArgs(argv) {
 
 function targetDir(flags) {
   if (flags.dir) return path.resolve(flags.dir);
-  if (flags.project) return path.join(process.cwd(), ".agent", "skills");
-  return path.join(os.homedir(), ".agent", "skills");
+  if (flags.project) return path.join(process.cwd(), ".agents", "skills");
+  return path.join(os.homedir(), ".agents", "skills");
 }
 
 function skillEntries() {

@@ -14,7 +14,7 @@ This downloads the `skills/` folder into `node_modules/@metrosmash/studio-qualit
 
 ### Global install (available in every project)
 
-Install once with `-g`, and the skills are copied into `~/.agent/skills/` so any agent session can use them — no per-project setup:
+Install once with `-g`, and the skills are copied into `~/.agents/skills/` so any agent session can use them — no per-project setup:
 
 ```sh
 npm i -g @metrosmash/studio-quality-design-skills
@@ -23,7 +23,7 @@ npm i -g @metrosmash/studio-quality-design-skills
 This runs automatically on global install. If it was skipped (e.g. `--ignore-scripts`), run it by hand:
 
 ```sh
-studio-quality-skills install          # global: ~/.agent/skills/
+studio-quality-skills install          # global: ~/.agents/skills/
 studio-quality-skills install --project # current project: ./.agent/skills/
 studio-quality-skills list              # show what's installed
 studio-quality-skills uninstall         # remove them again
@@ -33,6 +33,12 @@ Prefer not to install globally? `npx` works too — it fetches the package and r
 
 ```sh
 npx @metrosmash/studio-quality-design-skills install
+```
+
+If the global install gives you trouble (permissions, `PATH` not updated, or blocked install scripts), install into the current project instead — no global setup needed:
+
+```sh
+npx @metrosmash/studio-quality-design-skills install --project
 ```
 
 ## Skills

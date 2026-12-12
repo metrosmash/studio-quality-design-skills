@@ -1,17 +1,7 @@
-
 {
   "name": "@metrosmash/studio-quality-design-skills",
   "version": "1.0.0",
   "description": "Reusable AI agent skills for carousel and website creation",
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/metrosmash/studio-quality-design-skills.git"
-  },
-  "homepage": "https://github.com/metrosmash/studio-quality-design-skills#readme",
-  "bugs": {
-    "url": "https://github.com/metrosmash/studio-quality-design-skills/issues"
-  },
   "keywords": [
     "ai",
     "agent-skills",
@@ -23,9 +13,24 @@
     "unvibe",
     "claude-code"
   ],
+  "homepage": "https://github.com/metrosmash/studio-quality-design-skills#readme",
+  "bugs": {
+    "url": "https://github.com/metrosmash/studio-quality-design-skills/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/metrosmash/studio-quality-design-skills.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
   "files": [
     "skills",
     "README.md",
     "LICENSE"
-  ]
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
 }
